@@ -1,0 +1,330 @@
+[
+  {
+    "id": "account-balance",
+    "title": "Account Balance",
+    "keywords": [
+      "bank",
+      "banking",
+      "balance",
+      "account"
+    ]
+  },
+  {
+    "id": "advanced-form-validator",
+    "title": "Advanced Form Validator",
+    "keywords": [
+      "validation",
+      "validator"
+    ]
+  },
+  {
+    "id": "calendar-day",
+    "title": "Calendar Day",
+    "keywords": [
+      "calendar",
+      "date",
+      "schedule"
+    ]
+  },
+  {
+    "id": "chat-message",
+    "title": "Chat Message",
+    "keywords": []
+  },
+  {
+    "id": "child-list-template",
+    "title": "ChildList Template Expansion",
+    "keywords": []
+  },
+  {
+    "id": "coffee-order",
+    "title": "Coffee Order",
+    "keywords": [
+      "coffee",
+      "cafe",
+      "caf\u00e9",
+      "drink"
+    ]
+  },
+  {
+    "id": "contact-card",
+    "title": "Contact Card",
+    "keywords": [
+      "contact"
+    ]
+  },
+  {
+    "id": "countdown-timer",
+    "title": "Countdown Timer",
+    "keywords": [
+      "timer",
+      "countdown"
+    ]
+  },
+  {
+    "id": "credit-card",
+    "title": "Credit Card",
+    "keywords": [
+      "credit card"
+    ]
+  },
+  {
+    "id": "email-compose",
+    "title": "Email Compose",
+    "keywords": [
+      "email",
+      "mail"
+    ]
+  },
+  {
+    "id": "event-detail",
+    "title": "Event Detail",
+    "keywords": [
+      "event"
+    ]
+  },
+  {
+    "id": "financial-data-grid",
+    "title": "Financial Data Grid",
+    "keywords": [
+      "finance",
+      "financial"
+    ]
+  },
+  {
+    "id": "flight-status",
+    "title": "Flight Status",
+    "keywords": [
+      "flight",
+      "airplane",
+      "airline"
+    ]
+  },
+  {
+    "id": "incremental-dashboard",
+    "title": "Incremental Dashboard",
+    "keywords": []
+  },
+  {
+    "id": "live-invitation-builder",
+    "title": "Live Invitation Builder",
+    "keywords": [
+      "invitation",
+      "invite"
+    ]
+  },
+  {
+    "id": "login-form",
+    "title": "Login Form with Validation",
+    "keywords": [
+      "login",
+      "log in",
+      "sign in",
+      "signin",
+      "password"
+    ]
+  },
+  {
+    "id": "markdown-text",
+    "title": "Markdown Text Support",
+    "keywords": [
+      "markdown"
+    ]
+  },
+  {
+    "id": "modal",
+    "title": "Modal Sample",
+    "keywords": [
+      "modal",
+      "popup",
+      "dialog"
+    ]
+  },
+  {
+    "id": "movie-card",
+    "title": "Movie Card",
+    "keywords": [
+      "movie",
+      "film"
+    ]
+  },
+  {
+    "id": "music-player",
+    "title": "Music Player",
+    "keywords": [
+      "music",
+      "song",
+      "audio"
+    ]
+  },
+  {
+    "id": "notification-permission",
+    "title": "Notification Permission",
+    "keywords": [
+      "notification",
+      "permission"
+    ]
+  },
+  {
+    "id": "podcast-episode",
+    "title": "Podcast Episode",
+    "keywords": [
+      "podcast"
+    ]
+  },
+  {
+    "id": "product-card",
+    "title": "Product Card",
+    "keywords": [
+      "card design",
+      "product",
+      "shopping",
+      "retail"
+    ]
+  },
+  {
+    "id": "purchase-complete",
+    "title": "Purchase Complete",
+    "keywords": [
+      "purchase",
+      "receipt"
+    ]
+  },
+  {
+    "id": "recipe-card",
+    "title": "Recipe Card",
+    "keywords": [
+      "recipe",
+      "cooking"
+    ]
+  },
+  {
+    "id": "restaurant-card",
+    "title": "Restaurant Card",
+    "keywords": [
+      "restaurant",
+      "dining"
+    ]
+  },
+  {
+    "id": "scaffold-complex-layout",
+    "title": "Complex Layout",
+    "keywords": [
+      "complex layout"
+    ]
+  },
+  {
+    "id": "scaffold-formatted-text",
+    "title": "Formatted Text",
+    "keywords": [
+      "formatted text"
+    ]
+  },
+  {
+    "id": "scaffold-incremental",
+    "title": "Incremental",
+    "keywords": []
+  },
+  {
+    "id": "scaffold-interactive-button",
+    "title": "Interactive Button",
+    "keywords": [
+      "button"
+    ]
+  },
+  {
+    "id": "scaffold-row-layout",
+    "title": "Row Layout",
+    "keywords": [
+      "row"
+    ]
+  },
+  {
+    "id": "scaffold-simple-login-form",
+    "title": "Simple Login Form",
+    "keywords": []
+  },
+  {
+    "id": "scaffold-simple-text",
+    "title": "Simple Text",
+    "keywords": [
+      "text"
+    ]
+  },
+  {
+    "id": "shipping-status",
+    "title": "Shipping Status",
+    "keywords": [
+      "shipping",
+      "delivery",
+      "tracking"
+    ]
+  },
+  {
+    "id": "software-purchase",
+    "title": "Software Purchase",
+    "keywords": []
+  },
+  {
+    "id": "sports-player",
+    "title": "Sports Player",
+    "keywords": []
+  },
+  {
+    "id": "stats-card",
+    "title": "Stats Card",
+    "keywords": [
+      "stats",
+      "statistics"
+    ]
+  },
+  {
+    "id": "step-counter",
+    "title": "Step Counter",
+    "keywords": [
+      "steps",
+      "pedometer"
+    ]
+  },
+  {
+    "id": "task-card",
+    "title": "Task Card",
+    "keywords": [
+      "task",
+      "todo"
+    ]
+  },
+  {
+    "id": "track-list",
+    "title": "Track List",
+    "keywords": [
+      "tracks",
+      "playlist"
+    ]
+  },
+  {
+    "id": "user-profile",
+    "title": "User Profile",
+    "keywords": [
+      "profile",
+      "user"
+    ]
+  },
+  {
+    "id": "weather-current",
+    "title": "Weather Current",
+    "keywords": [
+      "weather",
+      "forecast"
+    ]
+  },
+  {
+    "id": "workout-summary",
+    "title": "Workout Summary",
+    "keywords": [
+      "workout",
+      "exercise",
+      "fitness"
+    ]
+  }
+]
